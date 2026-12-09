@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestión de ventas · Mauro Rosero | FOCUSTECH</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANkAAACeCAYAAAC/46+iAAAChElEQVR42u3dQXLDIBREwSGl+18ZHyAbLzwCoe4LpArp+ROZKCPJDJxvrPzBIkN4IoPnBicyKAf3Zz3hnykyuCe0KTJ4wFQTGZRDExmUt48ig/JUExmUQxMZlEMTGZRDExmUQxMZlEMb1gfTJtXzjiJDcOXQbBfJC0/Yj1f8tSgcOtmGyKAf27BdhBt3dSKD34c2RQY3TjSRQZnIoDPNpsjgpm2jyCDdrwVEBuVpdnm56dILM53WiQcfgMhg6y2jyMAkg0ebIgOTDEQGiAxEBiIDRAY7GiIDk4yseysuInMujv0/zC43CZhk2DI+en1FBuVfB0Tm05byuorMww86gQ2RnXdTmGjx4ANeuf0W2cH/6IBl6zd++T0Z+94oftfb5MPJJDv3AYiptsl/2hSZG8jDonjwYZp58viU9RiNs4s8d6oN0/yeD0iR7TnNpq1kfE+GUyB8d71EJjTK10lkQqN8fUQmNMrXRWRCo3w9RCY0ytdBZEKjvP4iExrfrfnwPZmLzqYfak58nHEDOL2x8Y5BZGKjvB0Xmdgo/64rsvNvGMEtfogksvfeSNMaAAAAAAAAAABAFr5I0zGmeMFovNwUEBmIDFtFRAYiA5EBIgORgcgAkYHIAJGByOIgMSIDRAa2LDnp0K41xSQDkYHIAJGByEBkgMhAZCAySwAiA5EBIgORwakuSxCv6ibNv74wyQSG7SKIDBAZiAxEBogMRAYiA0QW77xEZIDIQGQgMuKAMCKD+Hsy4omlSQaIDEQGIgNEBiIDRAYii++0EBkgMhAZiIw4hY/IIE7hYzpikoHIQGSAyEBkIDJAZHFAGJGByACRgcgAkcU5Q0QGIgNEBiKD1/gAq45GPckvKLIAAAAASUVORK5CYII=">
+  <style>
+    html, body { margin: 0; height: 100%; background: #fff; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+    .loader { position: fixed; inset: 0; display: grid; place-items: center; background: #fff; transition: opacity .35s; z-index: 2;
+      background-image: radial-gradient(rgba(17,17,19,.07) 1px, transparent 1.2px); background-size: 22px 22px; }
+    .loader.hide { opacity: 0; pointer-events: none; }
+    .box { text-align: center; color: #6b6b73; font-size: 13px; }
+    .box img { width: 72px; animation: p 1.4s ease-in-out infinite; }
+    .box p { letter-spacing: 2px; text-transform: uppercase; font-size: 11px; margin-top: 18px; }
+    .box a { display: none; margin-top: 14px; color: #111113; font-weight: 600; }
+    .box.slow a { display: inline-block; }
+    @keyframes p { 50% { opacity: .35; transform: scale(.94); } }
+  </style>
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="box" id="box">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANkAAACeCAYAAAC/46+iAAAChElEQVR42u3dQXLDIBREwSGl+18ZHyAbLzwCoe4LpArp+ROZKCPJDJxvrPzBIkN4IoPnBicyKAf3Zz3hnykyuCe0KTJ4wFQTGZRDExmUt48ig/JUExmUQxMZlEMTGZRDExmUQxMZlEMb1gfTJtXzjiJDcOXQbBfJC0/Yj1f8tSgcOtmGyKAf27BdhBt3dSKD34c2RQY3TjSRQZnIoDPNpsjgpm2jyCDdrwVEBuVpdnm56dILM53WiQcfgMhg6y2jyMAkg0ebIgOTDEQGiAxEBiIDRAY7GiIDk4yseysuInMujv0/zC43CZhk2DI+en1FBuVfB0Tm05byuorMww86gQ2RnXdTmGjx4ANeuf0W2cH/6IBl6zd++T0Z+94oftfb5MPJJDv3AYiptsl/2hSZG8jDonjwYZp58viU9RiNs4s8d6oN0/yeD0iR7TnNpq1kfE+GUyB8d71EJjTK10lkQqN8fUQmNMrXRWRCo3w9RCY0ytdBZEKjvP4iExrfrfnwPZmLzqYfak58nHEDOL2x8Y5BZGKjvB0Xmdgo/64rsvNvGMEtfogksvfeSNMaAAAAAAAAAABAFr5I0zGmeMFovNwUEBmIDFtFRAYiA5EBIgORgcgAkYHIAJGByOIgMSIDRAa2LDnp0K41xSQDkYHIAJGByEBkgMhAZCAySwAiA5EBIgORwakuSxCv6ibNv74wyQSG7SKIDBAZiAxEBogMRAYiA0QW77xEZIDIQGQgMuKAMCKD+Hsy4omlSQaIDEQGIgNEBiIDRAYii++0EBkgMhAZiIw4hY/IIE7hYzpikoHIQGSAyEBkIDJAZHFAGJGByACRgcgAkcU5Q0QGIgNEBiKD1/gAq45GPckvKLIAAAAASUVORK5CYII=" alt="FOCUSTECH · CRM de ventas">
+      <p>Cargando</p>
+      <a id="alt" target="_top">¿No carga? Ábrela aquí</a>
+    </div>
+  </div>
+  <iframe id="app" title="FOCUSTECH · CRM de ventas" allow="clipboard-write"></iframe>
+  <script>
+    var APP = 'https://script.google.com/macros/s/AKfycbzIDxAii7Q9c8642qTeEJZx6ci8tIwD79pexRcEu77xYukDSztCEMQruqijQdK7gXhd/exec';
+    var f = document.getElementById('app');
+    document.getElementById('alt').href = APP;
+    f.onload = function () { setTimeout(function () { document.getElementById('loader').classList.add('hide'); }, 600); };
+    setTimeout(function () { document.getElementById('box').classList.add('slow'); }, 9000);
+    f.src = APP;
+  </script>
+</body>
+</html>
